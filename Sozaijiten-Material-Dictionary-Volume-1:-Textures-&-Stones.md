@@ -3,8 +3,10 @@
 * https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=1
 * https://www.sozaijiten.com/files/pdf/listpdf/sj1list.pdf
 
+>We do have these images in the full original resolution of 2950 x 2094 but currently cannot provide a download to them outside of the parent companies website listed above.
 
-First of the Sozaijiten Material series. This series is used for a lot of the textures in SM64 with Volumes 1-7 having matches found. _(Volume 10 contains source images for unused textures.)_ 
+First of the Sozaijiten Material series. This series is used for a lot of the textures in SM64 with Volumes 1-7 having matches found. _(Volume 10 contains source images for unused textures.)_  
+
 
 This volume contains mostly rocky images with a few used in Bob-omb Battlefield.
 
