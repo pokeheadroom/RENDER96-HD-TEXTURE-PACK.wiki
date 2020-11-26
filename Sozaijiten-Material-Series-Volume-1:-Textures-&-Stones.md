@@ -1,4 +1,3 @@
-# Sozaijiten Material Series Volume 1: Textures & Stones.
 ![](https://www.suruga-ya.jp/database/pics_light/game/145044026.jpg)
 
 * https://www.sozaijiten.com/cdrom/sozaijiten.asp?vol=1
