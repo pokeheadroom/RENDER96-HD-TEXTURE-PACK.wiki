@@ -15,7 +15,7 @@ This volume contains mostly rocky images with a few used in Bob-omb Battlefield.
 
 Original Texture | Render96 
 ------------ | ------------- 
-Content from cell 1 | Content from cell 2 
+Texture here | HD Texture here
 Content in the first column | Content in the second column
 
 >Extra notes and images on how the original texture was made or how it's used in other games and media
