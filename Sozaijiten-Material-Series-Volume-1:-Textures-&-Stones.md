@@ -11,9 +11,11 @@ This volume contains mostly rocky images with a few used in Bob-omb Battlefield.
 
 
 ***
+![](http://i.sozaijiten.com/preview/990/99001077_PW.jpg)
 
+Original Texture | Render96 
+------------ | ------------- 
+Content from cell 1 | Content from cell 2 
+Content in the first column | Content in the second column
 
-First Header | Second Header | The Edited Image lol
------------- | ------------- | --------------------
-Content from cell 1 | Content from cell 2 | yeheheee
-Content in the first column | Content in the second column | hohoohhoooo
+>Extra notes and images on how the original texture was made or how it's used in other games and media
