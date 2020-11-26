@@ -10,23 +10,22 @@ First of the Sozaijiten Material series. This series is used for a lot of the te
 
 This volume contains mostly rocky images with a few used in Bob-omb Battlefield.
 
-
 ***
 ![](http://i.sozaijiten.com/preview/990/99001077_PW.jpg)
 
 Original Texture | Render96 
------------- | ------------- 
-Texture here | HD Texture here
-Content in the first column | Content in the second column
+:-------------:| ------------- 
+![](https://i.imgur.com/DXcVfi4.png)| <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.01800.rgba16.png" alt="alt text" width="256" height="256">
+Rocks in Bob-omb Battlefield | 
 
 >Extra notes and images on how the original texture was made or how it's used in other games and media
 ***
 ![](http://i.sozaijiten.com/preview/990/99001196_PW.jpg)
 
-Original Texture | Render96 
------------- | ------------- 
-Content from cell 1 | Content from cell 2 
-Content in the first column | Content in the second column
+Original Texture | In-Game | Render96 |
+------------ |:-------------:| ------------- |
+Content from cell 1 | Image Needed | uo |
+Content in the first column | Content in the second column |
 ***
 ![](http://i.sozaijiten.com/preview/990/99001197_PW.jpg)
 
