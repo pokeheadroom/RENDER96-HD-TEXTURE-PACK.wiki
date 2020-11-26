@@ -19,3 +19,17 @@ Content from cell 1 | Content from cell 2
 Content in the first column | Content in the second column
 
 >Extra notes and images on how the original texture was made or how it's used in other games and media
+***
+![](http://i.sozaijiten.com/preview/990/99001196_PW.jpg)
+
+Original Texture | Render96 
+------------ | ------------- 
+Content from cell 1 | Content from cell 2 
+Content in the first column | Content in the second column
+***
+![](http://i.sozaijiten.com/preview/990/99001197_PW.jpg)
+
+Original Texture | Render96 
+------------ | ------------- 
+Content from cell 1 | Content from cell 2 
+Content in the first column | Content in the second column
