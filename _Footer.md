@@ -3,4 +3,4 @@ If you wish to find new discoveries yourself the CD's listed here may still have
 
 SM64 began development in 1994 and all of the CD's found to have matches date near that time and have origins from Japan so there's potential in anything close to that year and region.
 
->These findings are unrelated to the Gigaleaks and began on a mere google search and a lot of luck
+>These findings are unrelated to the Gigaleaks and began on a mere google search of "Texture CD 1994" translated to Japanese and a lot of luck
