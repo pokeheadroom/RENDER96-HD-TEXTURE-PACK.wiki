@@ -19,7 +19,6 @@ Original Texture | In-Game | Render96 |
 ![](https://i.imgur.com/DXcVfi4.png) | Image Needed | <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.01800.rgba16.png" alt="alt text" width="256" height="256"> |
 c_isi01_txt | | bob_textures.01800.rgba16
 
->Extra notes and images on how the original texture was made or how it's used in other games and media
 ***
 ### SA196
 ![](http://i.sozaijiten.com/preview/990/99001196_PW.jpg)
@@ -28,11 +27,28 @@ Original Texture | In-Game | Render96 |
 :------------:|:-------------:|:-------------:|
 ![](https://i.imgur.com/hDCqkAz.png) | Image Needed | <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/grass/wf_textures.03000.rgba16.png" alt="alt text" width="256" height="256"> |
 j_isi_txt | | wf_textures.03000.rgba16
+
+Original Texture | In-Game | Render96 |
+:------------:|:-------------:|:-------------:|
+![](https://i.imgur.com/XhtiPeU.png) | Image Needed | <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/levels/thi/1.rgba16.png" alt="alt text" width="256" height="256"> |
+isihibi_txt | | 1.rgba16
 ***
 ### SA197
 ![](http://i.sozaijiten.com/preview/990/99001197_PW.jpg)
 
-Original Texture | Render96 
------------- | ------------- 
-Content from cell 1 | Content from cell 2 
-Content in the first column | Content in the second column
+Original Texture | In-Game | Render96 |
+:------------:|:-------------:|:-------------:|
+![](https://i.imgur.com/xrLBa1n.png) | Image Needed | <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.03000.rgba16.png" alt="alt text" width="256" height="256"> |
+c_iwa02_txt | | bob_textures.03000.rgba16
+
+Original Texture | In-Game | Render96 |
+:------------:|:-------------:|:-------------:|
+![](https://i.imgur.com/DqJb0e9.png) | Image Needed | <img src="https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK/blob/master/gfx/textures/generic/bob_textures.09800.rgba16.png" alt="alt text" width="256" height="256"> |
+c_tuti02_txt | | bob_textures.09800.rgba16
+
+> The dirt path uses bits and pieces of the rocks rearranged
+
+> ![](https://i.imgur.com/gDWK2JU.png) <img src="https://i.imgur.com/rugyyjU.png" alt="alt text" width="256" height="182">
+
+#### This image was also used in the 3DS tech demo 3D Challenge meaning Nintendo still uses the same images they obtained in 1994.
+<img src="https://i.imgur.com/7oXWR19.jpg" alt="alt text" width="512" height="286">
